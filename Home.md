@@ -1,6 +1,6 @@
 ## Welcome!
 
-This wiki documents the design of the [vondark](https://github.com/ajvondrak/vondark) color scheme.
+This wiki documents the design of the [vondark](https://github.com/ajvondrak/vondark) color scheme. For installation instructions, consult the project's [README](https://github.com/ajvondrak/vondark/blob/main/README.md).
 
 ## Contents
 
