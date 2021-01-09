@@ -1,0 +1,1 @@
+This wiki serves to document the design of the [ajvondrak/vondark](https://github.com/ajvondrak/vondark) color scheme.
