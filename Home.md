@@ -19,3 +19,7 @@ This wiki documents the design of the [vondark](https://github.com/ajvondrak/von
 * 💡 **[[Design]]**
 
   The conceptual framework that guided specific color choices for the scheme.
+
+* 🌈 **[[Highlighting]]**
+
+  A screenshot gallery showing all the highlighting features of the color scheme.
