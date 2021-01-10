@@ -18,4 +18,4 @@ This wiki documents the design of the [vondark](https://github.com/ajvondrak/von
 
 * 💡 **[[Design]]**
 
-  The conceptual framework used for choosing specific colors in the scheme.
+  The conceptual framework that guided specific color choices for the scheme.
