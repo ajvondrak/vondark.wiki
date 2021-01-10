@@ -15,3 +15,7 @@ This wiki documents the design of the [vondark](https://github.com/ajvondrak/von
 * ♿ **[[Accessibility]]**
 
   A look at some of the contrast ratios found in the color scheme and what standards they meet/fail.
+
+* 💡 **[[Design]]**
+
+  The conceptual framework used for choosing specific colors in the scheme.
