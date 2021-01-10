@@ -31,3 +31,11 @@ Some lines & columns can be highlighted *passively* without the user making an o
 ![Screenshot of parentheses being matched.](https://raw.githubusercontent.com/ajvondrak/vondark/images/matchparen.png)
 
 Bracket matching would conceptually fit the mold of this same passive highlighting. However, the normal passive grey (grey20) proves too hard to see when highlighting only a single character like a parenthesis. Instead, a brighter grey (grey40) is used.
+
+## Gutter
+
+![Screenshot of the line number gutter in two different configurations. On the left, absolute and relative numbers are enabled, but not the cursor line. On the right, only absolute numbers are enabled, but so is the cursor line.](https://raw.githubusercontent.com/ajvondrak/vondark/images/gutter.png)
+
+The left column of the window, often referred to as the "gutter", contains line numbers as well as other possible markers. The [`FoldColumn`](https://vimhelp.org/syntax.txt.html#hl-FoldColumn) highlighting is shown in the [Folds](#folds) section. The [`SignColumn`](https://vimhelp.org/syntax.txt.html#hl-SignColumn) highlighting is not shown. Typically it gets overwritten, such as by [vim-gitgutter](https://github.com/airblade/vim-gitgutter), but the default will be highlighted just like regular line numbers.
+
+Line numbers themselves shouldn't draw that much attention, so they're highlighted as *inactive text* in a medium grey (grey40). This goes for both absolute and relative line numbers, as can be seen in the left vertical split of the screenshot. If [`'cursorline'`](https://vimhelp.org/options.txt.html#'cursorline') is enabled, the passive highlight (grey20) will extend into the gutter and the absolute/relative number will be (comparatively) emphasized using the normal foreground color (grey80), as can be seen in the right vertical split of the screenshot.
