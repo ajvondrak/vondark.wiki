@@ -50,3 +50,13 @@ Diff mode is like its own little microcosm of syntax highlighting, so we dip int
 * yellow is Material Amber A400,
 * green is Material Green 500 (light), and
 * orange is Material Deep Orange 500 (light).
+
+## Folds
+
+![Screenshot of folds in various states with the fold column enabled for illustration.](https://raw.githubusercontent.com/ajvondrak/vondark/images/folds.png)
+
+While many color schemes choose to draw attention to folds using loud highlighting, this never made sense to me. I use folds to **get rid** of things I don't want to see! I even go so far as to set a custom [`'foldtext'`](https://vimhelp.org/options.txt.html#'foldtext') that does away with all the extraneous text and just shows the first line of the fold completely unaltered. This setting is used in the screenshot, just to illustrate what I'm designing against.
+
+Because of my strong feelings about folds, they're highlighted as *inactive text* in grey40. They're like comments (cf. the [Syntax](#syntax) section), but even dimmer. This makes them pretty low-contrast against the background, but that's intentional: they're designed to be less visible than any "real" text.
+
+However, there's an unintrusive way to draw slightly more attention to folds, in case they're too subtle. The [`'foldcolumn'`](https://vimhelp.org/options.txt.html#%27foldcolumn%27), while arguably a form of [passive highlighting](#passive-highlighting), is important for noticing where you have folded text (especially if you pare down your `'foldtext'` like I have). As such, its highlighting is elevated to an *active* Material Blue Grey 500 (light). This has much better contrast, so it's easier to spot, but it still doesn't get in the way too much. The fold column is shown in the screenshot, but if it's disabled you'll just have the grey40 text. The column might also be easier to see if you enable line numbers alongside it (cf. the [Gutter](#gutter) section).
