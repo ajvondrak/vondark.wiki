@@ -69,7 +69,7 @@ Though search is a form of active highlighting, using the standard Material Blue
 
 So instead, we give search a personality all its own using two of the chromatic shades: Material Deep Orange 500 (light) for the current incremental search and Material Amber A400 for the other results. Both types of result are also in bold. Applying these colors as backgrounds with the text inverted to grey10 gives the appearance of using a yellow highlighter, with a deeper orange for the active search. ✍️
 
-## Status lines
+## Status line
 
 ![Animated screenshot of a horizontal split where the status lines are shown for both the top and bottom windows. The top is a terminal window, the bottom is a normal window. In the animation, focus goes back & forth between the two windows, alternately focusing either the top terminal or the bottom buffer to show how the status lines change. You can also see the cursor move as focus changes.](https://raw.githubusercontent.com/ajvondrak/vondark/images/statuslines.gif)
 
