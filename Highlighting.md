@@ -71,7 +71,7 @@ So instead, we give search a personality all its own using two of the chromatic 
 
 ## Status lines
 
-![Screenshots of two MacVim GUIs side-by-side. In each, there's a horizontal split, and status lines are shown for both the top & bottom windows. The top is a terminal window, the bottom is a normal buffer. In the left MacVim, the terminal is not active and the normal buffer is active. In the right MacVim, the terminal is active and the normal buffer is not active.](https://raw.githubusercontent.com/ajvondrak/vondark/images/statuslines.png)
+![Animated screenshot of a horizontal split where the status lines are shown for both the top and bottom windows. The top is a terminal window, the bottom is a normal window. In the animation, focus goes back & forth between the two windows, alternately focusing either the top terminal or the bottom buffer to show how the status lines change. You can also see the cursor move as focus changes.](https://raw.githubusercontent.com/ajvondrak/vondark/images/statuslines.gif)
 
 [Status lines](https://vimhelp.org/windows.txt.html#status-line) are used to separate different windows. The status line of the currently focused window is highlighted differently from all the other non-current status lines. In Vim 8 you can also open a special [terminal window](https://vimhelp.org/terminal.txt.html), which highlights the status line differently to distinguish it from normal buffers.
 
@@ -79,16 +79,21 @@ Two rules apply to both types of status line:
 1. The current status line is highlighted as an *active UI* component using the brighter grey40 background.
 2. Other status lines are highlighted as *inactive UI* components in the dim grey20 background.
 
-However, the text colors change between the terminal windows & normal windows.
+However, the text colors change between the terminal windows & normal windows:
 * An inactive terminal window's status line uses Material Blue Grey 500 (light) text.
 * An active terminal window's status line uses Material Blue 500 (light) text.
 * Standard status lines always use the normal grey80 text.
 
 The two blues were chosen for their relative contrast: the blue-grey a dull, inactive shade compared to the light blue as a bright, active shade. Not only are they good duals of each other, they contrast well against their respective backgrounds.
 
-In the left screenshot, you see two windows in a horizontal split. On the top is a terminal window, on the bottom is a normal buffer, and they both have status lines thanks to `:set laststatus=1`. The normal buffer is the one that currently has focus, while the terminal window does not. As such, you see an inactive terminal status line (blue-grey on very dim grey) and a standard active status line (normal text on a brighter grey background).
+In the above animated screenshot, you see two windows in a horizontal split. On the top is a terminal window, on the bottom is a normal buffer, and they both have status lines thanks to `:set laststatus=1`. Focus bounces back & forth between the top and bottom, showing the four different cases:
 
-In the right screenshot, you see the same windows but with different focus. The terminal is now active, so its status line has light blue text on top of the brighter grey background. The normal buffer is now inactive, so its status line has normal text on a very dim grey background.
+1. Focused terminal, unfocused buffer:
+    * The terminal window's status line is a bright light-grey on a brighter grey40.
+    * The standard window's status line is the usual grey80 on a dim grey20.
+2. Unfocused terminal, focused buffer:
+    * The terminal window's status line is a dim blue-grey on a dim grey20.
+    * The standard window's status line is the usual grey80 on a brighter grey40.
 
 <!--
 " Command line
