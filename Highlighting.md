@@ -68,3 +68,70 @@ However, there's an unintrusive way to draw slightly more attention to folds, in
 Though search is a form of active highlighting, using the standard Material Blue Grey 500 (light) isn't very distinctive. It's too easy to confuse with standard visual mode highlighting. It's also hard to distinguish [`'incsearch'`](https://vimhelp.org/options.txt.html#'incsearch') results from [`'hlsearch'`](https://vimhelp.org/options.txt.html#'hlsearch') results using only one color. You'd have to resort to formatting tricks, like bold vs normal font or inverting the foreground/background colors. But none of those tricks make the search as distinguishable as I'd like.
 
 So instead, we give search a personality all its own using two of the chromatic shades: Material Deep Orange 500 (light) for the current incremental search and Material Amber A400 for the other results. Both types of result are also in bold. Applying these colors as backgrounds with the text inverted to grey10 gives the appearance of using a yellow highlighter, with a deeper orange for the active search. ✍️
+
+## Status lines
+
+![Screenshots of two MacVim GUIs side-by-side. In each, there's a horizontal split, and status lines are shown for both the top & bottom windows. The top is a terminal window, the bottom is a normal buffer. In the left MacVim, the terminal is not active and the normal buffer is active. In the right MacVim, the terminal is active and the normal buffer is not active.](https://raw.githubusercontent.com/ajvondrak/vondark/images/statuslines.png)
+
+[Status lines](https://vimhelp.org/windows.txt.html#status-line) are used to separate different windows. The status line of the currently focused window is highlighted differently from all the other non-current status lines. In Vim 8 you can also open a special [terminal window](https://vimhelp.org/terminal.txt.html), which highlights the status line differently to distinguish it from normal buffers.
+
+Two rules apply to both types of status line:
+1. The current status line is highlighted as an *active UI* component using the brighter grey40 background.
+2. Other status lines are highlighted as *inactive UI* components in the dim grey20 background.
+
+However, the text colors change between the terminal windows & normal windows.
+* An inactive terminal window's status line uses Material Blue Grey 500 (light) text.
+* An active terminal window's status line uses Material Blue 500 (light) text.
+* Standard status lines always use the normal grey80 text.
+
+The two blues were chosen for their relative contrast: the blue-grey a dull, inactive shade compared to the light blue as a bright, active shade. Not only are they good duals of each other, they contrast well against their respective backgrounds.
+
+In the left screenshot, you see two windows in a horizontal split. On the top is a terminal window, on the bottom is a normal buffer, and they both have status lines thanks to `:set laststatus=1`. The normal buffer is the one that currently has focus, while the terminal window does not. As such, you see an inactive terminal status line (blue-grey on very dim grey) and a standard active status line (normal text on a brighter grey background).
+
+In the right screenshot, you see the same windows but with different focus. The terminal is now active, so its status line has light blue text on top of the brighter grey background. The normal buffer is now inactive, so its status line has normal text on a very dim grey background.
+
+<!--
+" Command line
+call s:hi("Title",            {"fg": s:slate})
+call s:hi("Question",         {"fg": s:yellow})
+call s:hi("ModeMsg",          {"fg": s:slate})
+call s:hi("MoreMsg",          {"fg": s:green})
+call s:hi("ErrorMsg",         {"bg": s:red})
+call s:hi("WarningMsg",       {"fg": s:orange})
+call s:hi("Directory",        {"fg": s:blue})
+call s:hi("WildMenu",         {"fg": s:bg, "bg": s:slate, "ui": "bold"})
+wildmenu -> status line
+
+" Popup menu
+call s:hi("Pmenu",            {"fg": s:fg, "bg": s:dimmest})
+call s:hi("PmenuSel",         {"fg": s:bg, "bg": s:slate, "ui": "bold"})
+call s:hi("PmenuSbar",        {"bg": s:dimmer})
+call s:hi("PmenuThumb",       {"bg": s:fg})
+
+" Spelling
+call s:hi("SpellBad",         {"sp": s:red, "ui": "undercurl"})
+call s:hi("SpellCap",         {"sp": s:aqua, "ui": "undercurl"})
+call s:hi("SpellLocal",       {"sp": s:yellow, "ui": "undercurl"})
+call s:hi("SpellRare",        {"sp": s:yellow, "ui": "undercurl"})
+
+" Tabs & Splits
+call s:hi("TabLine",          {"fg": s:fg, "bg": s:dimmest})
+call s:hi("TabLineSel",       {"fg": s:bg, "bg": s:slate})
+call s:hi("TabLineFill",      {"bg": s:dimmest})
+call s:hi("VertSplit",        {"fg": s:dimmer})
+
+" Syntax
+call s:hi("Comment",          {"fg": s:dim})
+call s:hi("Constant",         {"fg": s:yellow})
+call s:hi("String",           {"fg": s:yellow, "bg": s:dimmest})
+call s:hi("Number",           {"fg": s:orange})
+call s:hi("Identifier",       {"fg": s:aqua})
+call s:hi("Statement",        {"fg": s:blue})
+call s:hi("PreProc",          {"fg": s:purple})
+call s:hi("Type",             {"fg": s:green})
+call s:hi("Special",          {"fg": s:pink})
+call s:hi("Underlined",       {"fg": s:slate, "ui": "bold"})
+call s:hi("Ignore",           {})
+call s:hi("Error",            {"bg": s:red})
+call s:hi("Todo",             {"ui": "bold"})
+-->
