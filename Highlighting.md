@@ -103,11 +103,22 @@ The [command line](https://vimhelp.org/cmdline.txt.html) itself isn't really hig
 
 In this screenshot of the `:set all` output, you can see the `--- Options ---` line towards the top. It gets highlighted by the [`Title`](https://vimhelp.org/syntax.txt.html#hl-Title) group as special text, much like the mode message. The `Title` group is also used by some languages' syntax highlighting, such as Markdown. Also, thanks to the [`more`](https://vimhelp.org/options.txt.html#%27more%27) option, you can see the `-- More --` message at the bottom. It gets highlighted in Material Green 500 (light), which is vaguely semantic: green for "go", as in moving forward, as in seeking through more text.
 
+![Screenshot showing an error when trying to write a buffer in Vim when the file's contents have changed on disk (without Vim rereading those contents back into the buffer). This triggers a yes/no prompt asking if we want to save the file anyway.](https://raw.githubusercontent.com/ajvondrak/vondark/images/noautoread.png)
+
+This screenshot goes through a circuitous process to trigger an error:
+1. We create a new file from the terminal.
+2. We edit the file in Vim and write the changes back to disk.
+3. We append text to the file from the terminal. Now the contents on disk won't match what's in the Vim buffer.
+4. Because we don't have [`'autoread'`](https://vimhelp.org/options.txt.html#%27autoread%27) enabled, Vim will trigger an error when we try to write the buffer back to disk.
+
+This specific error is interesting because it shows us two different highlighting groups.
+
+First, the error message is highlighted with a Material Red A400 background. Because as we all know, errors are red! 🛑 I opted to use this as the background color because I found that plain red text wasn't foreboding enough. Indeed, it was hardly even noticeable. While my natural inclination when highlighting the background like this would be to invert the foreground to grey10, here I opt for the normal grey80 text. Even though it's lower contrast (with a ratio of [2.4](https://contrastchecker.com/?c=cccccc&b=ff1744) versus [4.52](https://contrastchecker.com/?c=1a1a1a&b=ff1744)), for some reason I find the light text easier to read than the dark text.
+
+You can also see that the yes/no prompt is highlighted in Material Amber A400. Following the classic traffic light colors, this yellow is suitable for these neutral prompts. 🚥 The highlight group is called [`Question`](https://vimhelp.org/syntax.txt.html#hl-Question), but this is a bit of a misnomer: the same group is used to color the hit-enter prompt, which you can also see in the screenshot.
+
 <!--
 " Command line
-call s:hi("ErrorMsg",         {"bg": s:red})
-call s:hi("Question",         {"fg": s:yellow})
-
 call s:hi("WarningMsg",       {"fg": s:orange})
 
 call s:hi("Directory",        {"fg": s:blue})
