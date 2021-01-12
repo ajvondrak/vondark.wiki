@@ -95,14 +95,21 @@ In the above animated screenshot, you see two windows in a horizontal split. On 
     * The terminal window's status line is a dim blue-grey on a dim grey20.
     * The standard window's status line is the usual grey80 on a brighter grey40.
 
+## Command line
+
+The [command line](https://vimhelp.org/cmdline.txt.html) itself isn't really highlighted by Vim. Even the [`q:`](https://vimhelp.org/cmdline.txt.html#q:) buffer just uses Vimscript [syntax](#syntax) highlighting. But Vim *does* highlight different types of output that commands can generate, primarily from [messages](https://vimhelp.org/message.txt.html). For example, we already saw the [`ModeMsg`](https://vimhelp.org/syntax.txt.html#hl-ModeMsg) highlighting in the [Special text](#special-text) section, where `-- VISUAL BLOCK --` was displayed in the command line area. But there are several other scenarios.
+
+![Screenshot of `:set all` output.](https://raw.githubusercontent.com/ajvondrak/vondark/images/set-all.png)
+
+In this screenshot of the `:set all` output, you can see the `--- Options ---` line towards the top. It gets highlighted by the [`Title`](https://vimhelp.org/syntax.txt.html#hl-Title) group as special text, much like the mode message. The `Title` group is also used by some languages' syntax highlighting, such as Markdown. Also, thanks to the [`more`](https://vimhelp.org/options.txt.html#%27more%27) option, you can see the `-- More --` message at the bottom. It gets highlighted in Material Green 500 (light), which is vaguely semantic: green for "go", as in moving forward, as in seeking through more text.
+
 <!--
 " Command line
-call s:hi("Title",            {"fg": s:slate})
-call s:hi("Question",         {"fg": s:yellow})
-call s:hi("ModeMsg",          {"fg": s:slate})
-call s:hi("MoreMsg",          {"fg": s:green})
 call s:hi("ErrorMsg",         {"bg": s:red})
+call s:hi("Question",         {"fg": s:yellow})
+
 call s:hi("WarningMsg",       {"fg": s:orange})
+
 call s:hi("Directory",        {"fg": s:blue})
 call s:hi("WildMenu",         {"fg": s:bg, "bg": s:slate, "ui": "bold"})
 wildmenu -> status line
