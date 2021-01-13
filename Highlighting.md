@@ -117,10 +117,12 @@ First, the error message is highlighted with a Material Red A400 background. Bec
 
 You can also see that the yes/no prompt is highlighted in Material Amber A400. Following the classic traffic light colors, this yellow is suitable for these neutral prompts. 🚥 The highlight group is called [`Question`](https://vimhelp.org/syntax.txt.html#hl-Question), but this is a bit of a misnomer: the same group is used to color the hit-enter prompt, which you can also see in the screenshot.
 
+![Screenshot of the "search hit BOTTOM, continuing at TOP" warning message when `'wrapscan'` is enabled.](https://raw.githubusercontent.com/ajvondrak/vondark/images/wrapscan.png)
+
+Warning messages, being semantically "in between" the neutral question prompts and the alarming error messages, are highlighted as the color in between the yellow & red: Material Deep Orange 500 (light). This screenshot shows an example in the `search hit BOTTOM, continuing at TOP` message that you get from the [`'wrapscan'`](https://vimhelp.org/options.txt.html#%27wrapscan%27) option.
+
 <!--
 " Command line
-call s:hi("WarningMsg",       {"fg": s:orange})
-
 call s:hi("Directory",        {"fg": s:blue})
 call s:hi("WildMenu",         {"fg": s:bg, "bg": s:slate, "ui": "bold"})
 wildmenu -> status line
