@@ -121,11 +121,13 @@ You can also see that the yes/no prompt is highlighted in Material Amber A400. F
 
 Warning messages, being semantically "in between" the neutral question prompts and the alarming error messages, are highlighted as the color in between the yellow & red: Material Deep Orange 500 (light). This screenshot shows an example in the `search hit BOTTOM, continuing at TOP` message that you get from the [`'wrapscan'`](https://vimhelp.org/options.txt.html#%27wrapscan%27) option.
 
+![Screenshot of the enhanced tab completion menu.](https://raw.githubusercontent.com/ajvondrak/vondark/images/wildmenu.png)
+
+Finally, this screenshot shows command line highlighting for tab completion. In this example, we're trying to `:e` a file whose pathname we'll attempt to autocomplete. With the [`'wildmode'`](https://vimhelp.org/options.txt.html#%27wildmode%27) option set to `list,full`, the first `<tab>` will output a list of possible filenames. Here we see 3 directories (`foo/`, `bar/`, `baz/`) and 3 files (`do`, `re`, `mi`) arranged in alphabetical order. Notice that directories are highlighted in Material Blue A400, which distinguishes them from regular files.
+
+Due to the [`'wildmenu'`](https://vimhelp.org/options.txt.html#%27wildmenu%27) option, the second tab will trigger the enhanced completion menu. This inserts a [status line](#status-line) enumerating possible matches. This will have the same highlighting as a normal, active status line (as of this writing, you actually can't change this!). However, the current match is further highilghted as an *active selection* with a background of Material Blue Grey 500 (light) and inverted grey10 text in bold. By hitting `<tab>`, you cycle through possible matches. In the screenshot, we've hit `<tab>` a third time to move the selection over to the second item in the enhanced menu (the directory `baz/`).
+
 <!--
-" Command line
-call s:hi("Directory",        {"fg": s:blue})
-call s:hi("WildMenu",         {"fg": s:bg, "bg": s:slate, "ui": "bold"})
-wildmenu -> status line
 
 " Popup menu
 call s:hi("Pmenu",            {"fg": s:fg, "bg": s:dimmest})
