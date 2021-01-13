@@ -127,13 +127,18 @@ Finally, this screenshot shows command line highlighting for tab completion. In 
 
 Due to the [`'wildmenu'`](https://vimhelp.org/options.txt.html#%27wildmenu%27) option, the second tab will trigger the enhanced completion menu. This inserts a [status line](#status-line) enumerating possible matches. This will have the same highlighting as a normal, active status line (as of this writing, you actually can't change this!). However, the current match is further highilghted as an *active selection* with a background of Material Blue Grey 500 (light) and inverted grey10 text in bold. By hitting `<tab>`, you cycle through possible matches. In the screenshot, we've hit `<tab>` a third time to move the selection over to the second item in the enhanced menu (the directory `baz/`).
 
-<!--
+## Popup menu
 
-" Popup menu
-call s:hi("Pmenu",            {"fg": s:fg, "bg": s:dimmest})
-call s:hi("PmenuSel",         {"fg": s:bg, "bg": s:slate, "ui": "bold"})
-call s:hi("PmenuSbar",        {"bg": s:dimmer})
-call s:hi("PmenuThumb",       {"bg": s:fg})
+![Screenshot of the insert-mode completion popup menu.](https://raw.githubusercontent.com/ajvondrak/vondark/images/popup.png)
+
+The [popup](https://vimhelp.org/popup.txt.html) menu highlighting coordinates the different greys to create a holistic UI component.
+
+* Text is in the normal grey80.
+* The current completion is colored as an *active* selection in Material Blue Grey 500 (light), with the text inverted to grey10 in bold.
+* The popup menu's background is an *inactive UI* component in grey20, while the scrollbar is an *active UI* component in grey40. The distinction between "active" and "inactive" here is fairly arbitrary (it could go be argued either way), but using the darker background for the main window is better for text contrast.
+* The thumbnail in the scrollbar is also grey80, in keeping with the foreground of the main window.
+
+<!--
 
 " Spelling
 call s:hi("SpellBad",         {"sp": s:red, "ui": "undercurl"})
