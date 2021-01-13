@@ -138,13 +138,34 @@ The [popup](https://vimhelp.org/popup.txt.html) menu highlighting coordinates th
 * The popup menu's background is an *inactive UI* component in grey20, while the scrollbar is an *active UI* component in grey40. The distinction between "active" and "inactive" here is fairly arbitrary (it could go be argued either way), but using the darker background for the main window is better for text contrast.
 * The thumbnail in the scrollbar is also grey80, in keeping with the foreground of the main window.
 
-<!--
+## Spelling
 
-" Spelling
-call s:hi("SpellBad",         {"sp": s:red, "ui": "undercurl"})
-call s:hi("SpellCap",         {"sp": s:aqua, "ui": "undercurl"})
-call s:hi("SpellLocal",       {"sp": s:yellow, "ui": "undercurl"})
-call s:hi("SpellRare",        {"sp": s:yellow, "ui": "undercurl"})
+![Screenshot showing various spelling error situations.](https://raw.githubusercontent.com/ajvondrak/vondark/images/spelling.png)
+
+Borrowing from the standards set by Microsoft Word, [spelling](https://vimhelp.org/spell.txt.html) errors are highlighted with different colors of curly underlines:
+
+* Bad spelling is underlined in Material Red A400.
+* Capitalization issues are underlined in Material Blue 500 (light).
+* Rare or local spellings (determined by your [`'spelllang'`](https://vimhelp.org/options.txt.html#%27spelllang%27)) are underlined in Material Amber A400.
+
+The above screenshot comes from the MacVim GUI, where curly underlines are trivially supported. However, terminal support for curly underlines is inconsistent. Those that **do** support this type of underline don't always support coloring underlines separately from the text's normal foreground. As a compromise, when running Vim in the terminal, spelling errors will (a) attempt to use curly underlines (most terminals will fall back gracefully to straight underlines if undercurls aren't supported) and (b) set the foreground color of the text according to the above categories.
+
+![Screenshot of various spelling error situations in terminal Vim using iTerm2.](https://raw.githubusercontent.com/ajvondrak/vondark/images/termspelling.png)
+
+This screenshot shows Vim in an [iTerm2](https://iterm2.com/) window with the following configuration:
+
+```viml
+" use true colors in the terminal
+set termguicolors
+
+" use these escape codes to get curly underlines
+let &t_Cs = "\e[4:3m"
+let &t_Ce = "\e[4:0m"
+```
+
+See commit [f7d829d](https://github.com/ajvondrak/vondark/commit/f7d829d029c1bdd0a012db19c7ec5c5d9211670b) for more details.
+
+<!--
 
 " Tabs & Splits
 call s:hi("TabLine",          {"fg": s:fg, "bg": s:dimmest})
