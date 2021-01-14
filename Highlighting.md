@@ -161,13 +161,15 @@ let &t_Ce = "\e[4:0m"
 
 However, as of this writing, iTerm2 does not support coloring underlines separately from the foreground. There's no good way to detect this, so terminal highlighting will always just set the entire foreground color for spelling errors, as seen in the screenshot. See commit [`f7d829d`](https://github.com/ajvondrak/vondark/commit/f7d829d029c1bdd0a012db19c7ec5c5d9211670b) for details.
 
-<!--
+## Tabs & Splits
 
-" Tabs & Splits
-call s:hi("TabLine",          {"fg": s:fg, "bg": s:dimmest})
-call s:hi("TabLineSel",       {"fg": s:bg, "bg": s:slate})
-call s:hi("TabLineFill",      {"bg": s:dimmest})
-call s:hi("VertSplit",        {"fg": s:dimmer})
+![Screenshot of multiple tabs when GUI tabs are not enabled. Also, the current tab has a vertical split.](https://raw.githubusercontent.com/ajvondrak/vondark/images/tabs-n-splits.png)
+
+In terminal Vim, or in the GUI when you do not have `e` in your [`'guioptions'`](https://vimhelp.org/options.txt.html#%27guioptions%27), tabs will display at the top of the window similar to a [status line](#status-line). Like the status line, the tab line uses the same *active UI* and *inactive UI* background colors. We consider the current tab the "active" one, highlighted in a brighter grey40. The rest of the tab line is considered "inactive", highlighted in the dim grey20. Text is the normal grey80, although the default [`'tabline'`](https://vimhelp.org/options.txt.html#%27tabline%27) format will use the [`Title`](https://vimhelp.org/syntax.txt.html#hl-Title) group to display the number of splits in a tab. This can be seen in the screenshot as a `2` in the first tab's label colored Material Blue Grey 500 (light). The contrast is pretty poor, but changing the group would involve mangling `'tabline'`, which is certainly out of scope for a color scheme. If using GUI tabs isn't an option, then coming up with a better `'tabline'` is left as an exercise for the user.
+
+Also pictured in this screenshot is the [`VertSplit`](https://vimhelp.org/syntax.txt.html#hl-VertSplit) group. We've seen vertical splits in other screenshots, but it's worth pointing out that the column of `|` characters gets highlighted in the medium grey40. Normally we'd use the passive highlighting color, grey20, but the `|` character is so thin that it would be too hard to see in such a dim color.
+
+<!--
 
 " Syntax
 call s:hi("Comment",          {"fg": s:dim})
