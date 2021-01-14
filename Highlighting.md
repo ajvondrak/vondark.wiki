@@ -1,5 +1,21 @@
 This page gives a visually guided tour through the highlighting features of the vondark color scheme. It goes over the specific choices made given the [[Design]]. All the screenshots show [MacVim](https://macvim-dev.github.io/macvim/) GUI windows unless otherwise noted. The font is [Menlo](https://en.wikipedia.org/wiki/Menlo_%28typeface%29) normal 11pt.
 
+## Contents
+
+* [Intro](#intro)
+* [Special text](#special-text)
+* [Passive highlighting](#passive-highlighting)
+* [Gutter](#gutter)
+* [Diff mode](#diff-mode)
+* [Folds](#folds)
+* [Search](#search)
+* [Status line](#status-line)
+* [Command line](#command-line)
+* [Popup menu](#popup-menu)
+* [Spelling](#spelling)
+* [Tabs & Splits](#tabs--splits)
+* [Syntax](#syntax)
+
 ## Intro
 
 ![Screenshot showing the standard Vim intro message.](https://raw.githubusercontent.com/ajvondrak/vondark/images/intro.png)
