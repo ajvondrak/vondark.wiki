@@ -101,7 +101,7 @@ The [command line](https://vimhelp.org/cmdline.txt.html) itself isn't really hig
 
 ![Screenshot of `:set all` output.](https://raw.githubusercontent.com/ajvondrak/vondark/images/set-all.png)
 
-In this screenshot of the `:set all` output, you can see the `--- Options ---` line towards the top. It gets highlighted by the [`Title`](https://vimhelp.org/syntax.txt.html#hl-Title) group as special text, much like the mode message. The `Title` group is also used by some languages' syntax highlighting, such as Markdown. Also, thanks to the [`more`](https://vimhelp.org/options.txt.html#%27more%27) option, you can see the `-- More --` message at the bottom. It gets highlighted in Material Green 500 (light), which is vaguely semantic: green for "go", as in moving forward, as in seeking through more text.
+In this screenshot of the `:set all` output, you can see the `--- Options ---` line towards the top. It gets highlighted by the [`Title`](https://vimhelp.org/syntax.txt.html#hl-Title) group as special text, much like the mode message. The `Title` group is also used by some languages' syntax highlighting, such as Markdown. Also, thanks to the [`'more'`](https://vimhelp.org/options.txt.html#%27more%27) option, you can see the `-- More --` message at the bottom. It gets highlighted in Material Green 500 (light), which is vaguely semantic: green for "go", as in moving forward, as in seeking through more text.
 
 ![Screenshot showing an error when trying to write a buffer in Vim when the file's contents have changed on disk (without Vim rereading those contents back into the buffer). This triggers a yes/no prompt asking if we want to save the file anyway.](https://raw.githubusercontent.com/ajvondrak/vondark/images/noautoread.png)
 
