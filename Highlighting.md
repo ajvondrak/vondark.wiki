@@ -159,7 +159,7 @@ let &t_Cs = "\e[4:3m"
 let &t_Ce = "\e[4:0m"
 ```
 
-See commit [f7d829d](https://github.com/ajvondrak/vondark/commit/f7d829d029c1bdd0a012db19c7ec5c5d9211670b) for more details.
+See commit [`f7d829d`](https://github.com/ajvondrak/vondark/commit/f7d829d029c1bdd0a012db19c7ec5c5d9211670b) for more details.
 
 <!--
 
