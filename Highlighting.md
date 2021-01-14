@@ -115,7 +115,7 @@ This specific error is interesting because it shows us two different highlightin
 
 First, the error message is highlighted with a Material Red A400 background. Because as we all know, errors are red! 🛑 I opted to use this as the background color because I found that plain red text wasn't foreboding enough. Indeed, it was hardly even noticeable. While my natural inclination when highlighting the background like this would be to invert the foreground to grey10, here I opt for the normal grey80 text. Even though it's lower contrast (with a ratio of [2.4](https://contrastchecker.com/?c=cccccc&b=ff1744) versus [4.52](https://contrastchecker.com/?c=1a1a1a&b=ff1744)), for some reason I find the light text easier to read than the dark text.
 
-You can also see that the yes/no prompt is highlighted in Material Amber A400. Following the classic traffic light colors, this yellow is suitable for these neutral prompts. 🚥 The highlight group is called [`Question`](https://vimhelp.org/syntax.txt.html#hl-Question), but this is a bit of a misnomer: the same group is used to color the hit-enter prompt, which you can also see in the screenshot.
+You can also see that the yes/no prompt is highlighted in Material Amber A400. Following the classic traffic light colors, such a yellow is suitable for these neutral prompts. 🚥 The highlight group is called [`Question`](https://vimhelp.org/syntax.txt.html#hl-Question), but this is a bit of a misnomer: the same group is used to color the hit-enter prompt, which you can also see in the screenshot.
 
 ![Screenshot of the "search hit BOTTOM, continuing at TOP" warning message when `'wrapscan'` is enabled.](https://raw.githubusercontent.com/ajvondrak/vondark/images/wrapscan.png)
 
