@@ -89,7 +89,7 @@ The two blues were chosen for their relative contrast: the blue-grey a dull, ina
 In the above animated screenshot, you see two windows in a horizontal split. On the top is a terminal window, on the bottom is a normal buffer, and they both have status lines thanks to `:set laststatus=1`. Focus bounces back & forth between the top and bottom, showing the four different cases:
 
 1. Focused terminal, unfocused buffer:
-    * The terminal window's status line is a bright light-grey on a brighter grey40.
+    * The terminal window's status line is a bright light-blue on a brighter grey40.
     * The standard window's status line is the usual grey80 on a dim grey20.
 2. Unfocused terminal, focused buffer:
     * The terminal window's status line is a dim blue-grey on a dim grey20.
