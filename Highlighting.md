@@ -152,13 +152,9 @@ The above screenshot comes from the MacVim GUI, where curly underlines are trivi
 
 ![Screenshot of various spelling error situations in terminal Vim using iTerm2.](https://raw.githubusercontent.com/ajvondrak/vondark/images/termspelling.png)
 
-This screenshot shows Vim in an [iTerm2](https://iterm2.com/) window with the following configuration:
+This screenshot demonstrates the terminal highlighting using Vim in an [iTerm2](https://iterm2.com/) window. The coloring is made possible with [`'termguicolors'`](https://vimhelp.org/options.txt.html#%27termguicolors%27), and undercurls are made possible using
 
 ```viml
-" use true colors in the terminal
-set termguicolors
-
-" use these escape codes to get curly underlines
 let &t_Cs = "\e[4:3m"
 let &t_Ce = "\e[4:0m"
 ```
