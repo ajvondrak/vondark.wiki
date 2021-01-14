@@ -135,7 +135,7 @@ The [popup](https://vimhelp.org/popup.txt.html) menu highlighting coordinates th
 
 * Text is in the normal grey80.
 * The current completion is colored as an *active* selection in Material Blue Grey 500 (light), with the text inverted to grey10 in bold.
-* The popup menu's background is an *inactive UI* component in grey20, while the scrollbar is an *active UI* component in grey40. The distinction between "active" and "inactive" here is fairly arbitrary (it could go be argued either way), but using the darker background for the main window is better for text contrast.
+* The popup menu's background is an *inactive UI* component in grey20, while the scrollbar is an *active UI* component in grey40. The distinction between "active" and "inactive" here is fairly arbitrary (it could be argued either way), but using the darker background for the main window is better for text contrast.
 * The thumbnail in the scrollbar is also grey80, in keeping with the foreground of the main window.
 
 ## Spelling
