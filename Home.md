@@ -23,3 +23,7 @@ This wiki documents the design of the [vondark](https://github.com/ajvondrak/von
 * 🌈 **[[Highlighting]]**
 
   A screenshot gallery showing all the highlighting features of the color scheme.
+
+* 📸 **[[Examples]]**
+
+  A screenshot gallery showing syntax highlighting examples in various languages.

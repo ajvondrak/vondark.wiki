@@ -1,0 +1,1 @@
+This page showcases the vondark color scheme on source code in various different languages. Most of the examples are taken from the implementations of various [Redis client libraries](https://redis.io/clients). All the screenshots show [MacVim](https://macvim-dev.github.io/macvim/) GUI windows. The font is [Menlo](https://en.wikipedia.org/wiki/Menlo_%28typeface%29) normal 11pt.
