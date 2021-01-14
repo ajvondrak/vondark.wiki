@@ -169,20 +169,10 @@ In terminal Vim, or in the GUI when you do not have `e` in your [`'guioptions'`]
 
 Also pictured in this screenshot is the [`VertSplit`](https://vimhelp.org/syntax.txt.html#hl-VertSplit) group. We've seen vertical splits in other screenshots, but it's worth pointing out that the column of `|` characters gets highlighted in the medium grey40. Normally we'd use the passive highlighting color, grey20, but the `|` character is so thin that it would be too hard to see in such a dim color.
 
-<!--
+## Syntax
 
-" Syntax
-call s:hi("Comment",          {"fg": s:dim})
-call s:hi("Constant",         {"fg": s:yellow})
-call s:hi("String",           {"fg": s:yellow, "bg": s:dimmest})
-call s:hi("Number",           {"fg": s:orange})
-call s:hi("Identifier",       {"fg": s:aqua})
-call s:hi("Statement",        {"fg": s:blue})
-call s:hi("PreProc",          {"fg": s:purple})
-call s:hi("Type",             {"fg": s:green})
-call s:hi("Special",          {"fg": s:pink})
-call s:hi("Underlined",       {"fg": s:slate, "ui": "bold"})
-call s:hi("Ignore",           {})
-call s:hi("Error",            {"bg": s:red})
-call s:hi("Todo",             {"ui": "bold"})
--->
+![Screenshot of the syntax groups as seen in `:h group-name`.](https://raw.githubusercontent.com/ajvondrak/vondark/images/syntax.png)
+
+Finally, the bulk of the [[Color Palette]] is used to highlight the canonical syntax groups, as detailed in the [[Design]]. The groups can be seen in the above screenshot taken from Vim's [syntax help page](https://vimhelp.org/syntax.txt.html#group-name).
+
+What the highlighting actually looks like in the wild will vary based on your language and its corresponding syntax definition. It would be impossible to showcase all the possibilities. However, several example screenshots are available on the [[Examples]] page.
